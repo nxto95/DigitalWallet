@@ -1,5 +1,8 @@
 <Solution>
+  <Project Path="DigitalWalletBLL.Tests/DigitalWalletBLL.Tests.csproj" />
   <Project Path="DigitalWalletBLL/DigitalWalletBLL.csproj" />
+  <Project Path="DigitalWalletDAL.Tests/DigitalWalletDAL.Tests.csproj" />
   <Project Path="DigitalWalletDAL/DigitalWalletDAL.csproj" />
+  <Project Path="DigitalWalletPL.Tests/DigitalWalletPL.Tests.csproj" />
   <Project Path="DigitalWalletPL/DigitalWalletPL.csproj" />
 </Solution>
